@@ -4,7 +4,7 @@ FROM golangci/golangci-lint:v2.15.0 AS golangci-lint
 
 FROM node:26.13.0-trixie-slim AS node
 
-FROM golang:1.27.3-trixie
+FROM golang:1.27.4-trixie
 
 COPY --from=golangci-lint /usr/bin/golangci-lint /usr/local/bin/golangci-lint
 
