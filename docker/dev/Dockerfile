@@ -1,6 +1,6 @@
 # Don't bump these by hand: Dependabot opens a PR for each new release
 # (see "Tool versions" in CONTRIBUTING.md).
-FROM golangci/golangci-lint:v2.15.0 AS golangci-lint
+FROM golangci/golangci-lint:v2.16.0 AS golangci-lint
 
 FROM node:26.13.0-trixie-slim AS node
 
